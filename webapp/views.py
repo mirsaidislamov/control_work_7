@@ -1,3 +1,9 @@
 from django.shortcuts import render
 
-# Create your views here.
+from webapp.models import Guestbook
+
+def guestbook_view(request):
+    reviews = Guestbook.objects.filter(status='active').order_by('-created_at')
+    return render(request, 'guestbook.html', {'reviews': reviews})
+    context = {'reviews': reviews}
+    return render(request, 'guestbook.html', context)
