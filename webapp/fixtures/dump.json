@@ -1,0 +1,92 @@
+[
+{
+  "model": "webapp.guestbook",
+  "pk": 1,
+  "fields": {
+    "user_name": "User-1",
+    "user_email": "user_1@user.user",
+    "user_text": "Some random text 1",
+    "created_at": "2025-11-08T06:43:07.468Z",
+    "updated_at": "2025-11-08T06:43:07.468Z",
+    "status": "active"
+  }
+},
+{
+  "model": "webapp.guestbook",
+  "pk": 2,
+  "fields": {
+    "user_name": "User-2",
+    "user_email": "user_2@user.user",
+    "user_text": "Some random text 1",
+    "created_at": "2025-11-08T06:43:38.407Z",
+    "updated_at": "2025-11-08T06:43:38.407Z",
+    "status": "active"
+  }
+},
+{
+  "model": "webapp.guestbook",
+  "pk": 3,
+  "fields": {
+    "user_name": "User-3",
+    "user_email": "user_2@user.user",
+    "user_text": "Some random text 1",
+    "created_at": "2025-11-08T06:44:03.743Z",
+    "updated_at": "2025-11-08T06:44:03.743Z",
+    "status": "blocked"
+  }
+},
+{
+  "model": "webapp.guestbook",
+  "pk": 4,
+  "fields": {
+    "user_name": "User-1",
+    "user_email": "user_1@user.user",
+    "user_text": "Some random text 3",
+    "created_at": "2025-11-08T06:44:21.847Z",
+    "updated_at": "2025-11-08T06:44:21.847Z",
+    "status": "blocked"
+  }
+},
+{
+  "model": "webapp.guestbook",
+  "pk": 5,
+  "fields": {
+    "user_name": "User-2",
+    "user_email": "user_2@user.user",
+    "user_text": "Some random text 5",
+    "created_at": "2025-11-08T06:44:45.055Z",
+    "updated_at": "2025-11-08T06:44:45.055Z",
+    "status": "active"
+  }
+},
+{
+  "model": "webapp.guestbook",
+  "pk": 6,
+  "fields": {
+    "user_name": "User-4",
+    "user_email": "user_4@user.user",
+    "user_text": "Some random text 4",
+    "created_at": "2025-11-08T06:44:59.162Z",
+    "updated_at": "2025-11-08T06:44:59.162Z",
+    "status": "active"
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$qUcHqX0LL3nNIs5G8jV8n2$UAUGxb59Ga/m35SYX/6WLR0sCcaybOtiPmHn1lweBMc=",
+    "last_login": "2025-11-07T11:52:55.324Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-11-07T11:52:24.315Z",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]
