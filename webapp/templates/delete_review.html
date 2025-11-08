@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Удаление записи{% endblock %}
+
+{% block content %}
+    <h1>Удалить запись</h1>
+    <form method="POST" action="">
+        {% include 'partial/review_form.html' %}
+        <button type="submit" class="btn btn-primary">Удалить</button>
+        <a href="{% url 'guestbook' %}" class="btn btn-secondary">Отмена</a>
+    </form>
+
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block title %}Редактирование записи{% endblock %}
+
+{% block content %}
+    <h1>Редактировать запись</h1>
+    <form method="POST" action="">
+        {% include 'partial/review_form.html' %}
+        <button type="submit" class="btn btn-primary">Сохранить</button>
+    </form>
+{% endblock %}
